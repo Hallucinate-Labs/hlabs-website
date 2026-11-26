@@ -1,0 +1,2 @@
+Handshake illustration: Phosphor Icons (https://phosphoricons.com), MIT License, Copyright (c) 2023 Phosphor Icons.
+Smooth scrolling: Lenis (MIT). Animations: GSAP.
